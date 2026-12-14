@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krawl barefoot shoes</title>
+<meta name="claude:search" content="Website for Krawl, a barefoot shoe brand that pairs natural foot movement with an athletic sneaker look. Visitors see the shoe, its features, launch pricing, the Explore Beyond campaign and can join a preorder waitlist. Dark charcoal, warm cream and burnt orange, set in Montserrat. A brand landing page and online store front.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400..900;1,700..900&display=swap">
+<style>
+:root{color-scheme:light dark;--char:#292825;--cream:#EFE8DA;--or:#C8754A;--rust:#9A4F28;
+--bg:light-dark(#EFE8DA,#1E1D1B);--ink:light-dark(#292825,#EFE8DA);--soft:light-dark(#4F4A42,#CFC6B4);--panel:light-dark(#F8F5EE,#292825);--line:light-dark(#D8CFBE,#3D3A35);--acc:light-dark(#9A4F28,#D9875A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:20px;letter-spacing:0}
+p{margin:0}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.dark{background:var(--char);color:var(--cream)}
+.dark .soft{color:#CFC6B4}
+.soft{color:var(--soft)}
+.kicker{font-weight:700;color:var(--acc);margin-bottom:12px}
+.dark .kicker{color:var(--or)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--or);color:#1E1D1B;font-weight:800;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,nav a:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+/* nav */
+header{position:sticky;top:0;z-index:5;background:var(--char);color:var(--cream);padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:24px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-style:italic;font-size:22px;letter-spacing:.04em}
+.brand svg{width:34px;height:24px}
+nav{display:flex;gap:22px;margin-left:auto;overflow-x:auto}
+nav a{text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;padding-block:10px}
+nav a:hover{color:var(--or)}
+header .btn{min-height:40px;padding:0 18px;font-size:15px}
+@media(max-width:760px){nav{display:none}header .btn{margin-left:auto}}
+/* hero */
+.hero{background:var(--char);color:var(--cream);padding-inline:max(5vw,16px);padding-block:clamp(32px,5vw,72px) 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,4.4vw,62px);font-style:italic;text-transform:uppercase;letter-spacing:-.01em}
+.hero .lede{font-size:clamp(17px,1.6vw,20px);color:#CFC6B4;margin:20px 0 28px;max-width:30em}
+.hero .copy{padding-bottom:clamp(32px,5vw,72px);padding-top:8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.price-note{margin-top:18px;font-size:14px;color:#CFC6B4}
+.shot{aspect-ratio:637/368;border-radius:20px 20px 0 0;background:url(img/prototype.png) 59.4% 0/241% auto no-repeat;box-shadow:0 -20px 60px rgba(0,0,0,.35)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .copy{padding-bottom:0}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.stat b{display:block;font-size:clamp(48px,7vw,88px);font-weight:900;line-height:1;color:var(--acc);letter-spacing:-.03em}
+.stat p{margin-top:10px;max-width:22em}
+.stats .lead h2{margin-bottom:14px}
+/* product */
+.prod{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center}
+.prod img{border-radius:20px}
+.feat{list-style:none;margin:24px 0 0;padding:0}
+.feat li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:16px 0;border-top:2px solid var(--line)}
+.feat li b{font-weight:800}
+.buy{margin-top:28px;padding:24px;border-radius:18px;background:var(--panel)}
+.buy .row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.buy .amt{font-size:32px;font-weight:900}
+.sw{display:flex;gap:12px;margin:16px 0}
+.sw label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--line);cursor:pointer;font-weight:600}
+.sw input{accent-color:var(--or);width:18px;height:18px}
+.dot{width:18px;height:18px;border-radius:50%;border:1px solid #8a8070}
+@media(max-width:860px){.prod{grid-template-columns:1fr}.feat li{grid-template-columns:120px 1fr}}
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:36px}
+.why div{padding:28px;border-radius:18px;background:#34322E}
+.why h3{color:var(--cream);margin-bottom:10px}
+.compare{margin-top:48px}
+.bar{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) 40px;gap:16px;align-items:center;padding:10px 0}
+.bar .t{height:16px;border-radius:8px;background:#3D3A35}
+.bar .t i{display:block;height:100%;border-radius:8px;background:var(--or)}
+.bar span:last-child{font-weight:800;text-align:right}
+/* campaign */
+.ads{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,1fr);gap:16px;margin-top:36px;align-items:start}
+.ads figure{margin:0}
+.ads img{border-radius:14px;width:100%}
+.ads figcaption{font-size:14px;margin-top:10px}
+@media(max-width:760px){.ads{grid-template-columns:1fr}}
+/* how to buy */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;margin-top:36px;border-top:3px solid var(--ink)}
+.steps div{padding:24px 24px 24px 0}
+.steps b{display:block;font-size:22px;font-weight:900;margin-bottom:6px}
+.perks{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.perks span{padding:10px 16px;border-radius:999px;background:var(--panel);font-weight:700;font-size:15px}
+/* waitlist */
+.wl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+form{display:grid;gap:14px;padding:28px;border-radius:20px;background:#34322E}
+label.f{display:grid;gap:6px;font-weight:700;font-size:15px}
+input[type=email],input[type=text],select{min-height:48px;border-radius:12px;border:2px solid #5A554D;background:#1E1D1B;color:var(--cream);padding:0 14px;font:inherit;font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ok{display:none;padding:16px;border-radius:12px;background:var(--or);color:#1E1D1B;font-weight:700}
+.demo{font-size:13px;color:#CFC6B4}
+@media(max-width:760px){.wl{grid-template-columns:1fr}}
+/* fit */
+.fit{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:start;margin-top:36px}
+.how{list-style:none;margin:0;padding:0;counter-reset:s}
+.how li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:14px 0;border-top:2px solid var(--line)}
+.how li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--or);color:#1E1D1B;display:grid;place-items:center;font-weight:900}
+.how b{display:block}
+.tip{margin-top:20px;padding:18px 20px;border-radius:14px;background:var(--bg);font-size:15px}
+.calc{padding:24px;border-radius:20px;background:var(--bg)}
+.seg{display:inline-flex;border-radius:999px;box-shadow:inset 0 0 0 2px var(--line);padding:3px}
+.seg button{min-height:40px;padding:0 16px;border:0;border-radius:999px;background:none;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--or);color:#1E1D1B}
+.ctrls{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.len{display:grid;gap:6px;font-weight:700;font-size:15px}
+.len input{min-height:48px;width:9em;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--ink);padding:0 14px;font:inherit;font-size:16px}
+.res{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:20px 0;padding:18px 20px;border-radius:14px;background:var(--char);color:var(--cream)}
+.res b{font-size:clamp(28px,3.4vw,40px);font-weight:900;color:var(--or);line-height:1}
+.res span{flex:1 1 200px;font-size:15px;color:#CFC6B4}
+.res .btn{min-height:44px}
+.chart{width:100%;border-collapse:collapse;font-size:15px}
+.chart th{position:sticky;top:0;background:var(--bg);text-align:left;padding:8px 10px;border-bottom:2px solid var(--ink);font-weight:800}
+.chart td{padding:7px 10px;border-bottom:1px solid var(--line)}
+.chart tr.on td{background:var(--or);color:#1E1D1B;font-weight:800}
+.chart-wrap{max-height:330px;overflow:auto;border-radius:10px}
+@media(max-width:860px){.fit{grid-template-columns:1fr}}
+/* faq */
+details{border-top:2px solid var(--line);padding:6px 0}
+details:last-child{border-bottom:2px solid var(--line)}
+summary{cursor:pointer;font-weight:800;font-size:18px;min-height:52px;display:flex;align-items:center;list-style:none}
+summary::after{content:"+";margin-left:auto;font-size:26px;color:var(--acc)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;max-width:62ch}
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,64px)}
+@media(max-width:760px){.faq{grid-template-columns:1fr}}
+footer{background:#1E1D1B;color:#CFC6B4;padding-inline:max(5vw,16px);padding-block:48px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start}
+footer img{width:220px;border-radius:12px}
+footer p{font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="#top" aria-label="Krawl home"><svg viewBox="0 0 34 24" aria-hidden="true"><path d="M2 22 15 4l3 2-9 12 8-6 13 10z" fill="#EFE8DA"/><circle cx="29" cy="5" r="4" fill="#C8754A"/></svg>KRAWL</a>
+<nav aria-label="Main">
+<a href="#shoe">The shoe</a><a href="#fit">Fit guide</a><a href="#why">Why barefoot</a><a href="#explore">Explore Beyond</a><a href="#buy">How to buy</a><a href="#faq">FAQ</a>
+</nav>
+<a class="btn" href="#waitlist">Join the waitlist</a>
+</div>
+</header>
+
+<section class="hero" id="top">
+<div class="wrap">
+<div class="copy">
+<p class="kicker">Barefoot shoes for a stronger you</p>
+<h1>Barefoot shoes. Built to go beyond.</h1>
+<p class="lede">Natural movement in a shoe you actually want to be seen in. A wide toe box and a thin, flexible sole, inside a modern athletic sneaker.</p>
+<div class="cta"><a class="btn" href="#waitlist">Join the preorder waitlist</a><a class="btn ghost" href="#shoe">See the shoe</a></div>
+<p class="price-note">First drop, launch price $75–$100. Limited quantities.</p>
+</div>
+<div class="shot" role="img" aria-label="The Krawl barefoot sneaker in cream with an orange K logo, on a rocky mountain ridge at sunset"></div>
+</div>
+</section>
+
+<section class="band" aria-labelledby="problem">
+<div class="wrap stats">
+<div class="lead"><p class="kicker">The problem</p><h2 id="problem">Healthy feet shouldn’t mean ugly shoes.</h2><p class="soft">We showed people a classic toe-shoe and asked what they thought.</p></div>
+<div class="stat"><b>75.8%</b><p>said that look would stop them buying, even knowing the benefits.</p></div>
+<div class="stat"><b>93.8%</b><p>would be interested in barefoot shoes that actually looked good.</p></div>
+</div>
+<p class="wrap soft" style="font-size:13px;margin-top:28px">From the Krawl market survey, 33 responses.</p>
+</section>
+
+<section class="band" id="shoe" aria-labelledby="shoe-h" style="background:var(--panel)">
+<div class="wrap prod">
+<img src="img/prototype.png" alt="Krawl prototype board: the cream sneaker from the side, top, back and sole, close-ups of the laces, knit texture and heel tab, and concept sketches labelled flexible upper, wide toe box and minimal stack height" width="1536" height="1024">
+<div>
+<p class="kicker">The first drop</p>
+<h2 id="shoe-h">The Krawl outdoor performance shoe.</h2>
+<ul class="feat">
+<li><b>Wide toe box</b><span class="soft">Room for your toes to spread naturally.</span></li>
+<li><b>Thin, flat sole</b><span class="soft">Feel the ground. Zero heel lift.</span></li>
+<li><b>Flexible</b><span class="soft">Bends with your foot, not against it.</span></li>
+<li><b>Lightweight</b><span class="soft">Breathable knit upper, durable traction.</span></li>
+</ul>
+<div class="buy">
+<div class="row"><span class="amt">$75–$100</span><span class="soft">Launch price range</span></div>
+<div class="sw" role="radiogroup" aria-label="Colour">
+<label><input type="radio" name="col" id="col-cream" value="Cream" checked><span class="dot" style="background:#EFE8DA"></span>Cream</label>
+<label><input type="radio" name="col" id="col-char" value="Charcoal"><span class="dot" style="background:#292825"></span>Charcoal</label>
+</div>
+<a class="btn" href="#waitlist" id="reserve">Reserve the Cream pair</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="fit" aria-labelledby="fit-h">
+<div class="wrap">
+<p class="kicker">Fit guide</p>
+<h2 id="fit-h">Find your Krawl size in two minutes.</h2>
+<div class="fit">
+<div>
+<ol class="how">
+<li><div><b>Stand on paper</b><span class="soft">Heel against a wall, full weight on the foot, socks on.</span></div></li>
+<li><div><b>Mark your longest toe</b><span class="soft">Hold the pen straight up and mark the tip.</span></div></li>
+<li><div><b>Measure heel to mark</b><span class="soft">Use a ruler in centimetres or inches.</span></div></li>
+<li><div><b>Do both feet</b><span class="soft">Use the longer one and enter it here.</span></div></li>
+</ol>
+<p class="tip"><b>Barefoot sizing tip:</b> barefoot shoes should leave about a thumb’s width of room past your toes so they can spread. If you land between sizes, go up. Fit not right? Exchanges are free.</p>
+</div>
+<div class="calc">
+<div class="ctrls">
+<div class="seg" role="group" aria-label="Size chart"><button type="button" id="fit-m" aria-pressed="true">Men’s</button><button type="button" id="fit-w" aria-pressed="false">Women’s</button></div>
+<div class="seg" role="group" aria-label="Units"><button type="button" id="u-cm" aria-pressed="true">cm</button><button type="button" id="u-in" aria-pressed="false">in</button></div>
+<label class="len" for="foot">Foot length<input type="number" id="foot" inputmode="decimal" step="0.1" min="5" max="35" value="26.4"></label>
+</div>
+<div class="res" role="status"><b id="res-size">US Men’s 9</b><span id="res-note">Fits feet up to 26.7 cm.</span><a class="btn" href="#waitlist" id="res-use">Use this size</a></div>
+<div class="chart-wrap"><table class="chart"><thead><tr><th>US size</th><th>Foot length (cm)</th><th>Foot length (in)</th></tr></thead><tbody id="chart"></tbody></table></div>
+<p class="soft" style="font-size:13px;margin-top:10px">Standard US foot-length chart. Final Krawl sizing is confirmed before the first drop.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band dark" id="why" aria-labelledby="why-h">
+<div class="wrap">
+<p class="kicker">Why barefoot</p>
+<h2 id="why-h">Let your feet do what they were built to do.</h2>
+<div class="why">
+<div><h3>Move naturally</h3><p class="soft">No raised heel or stiff sole getting in the way of how your foot moves.</p></div>
+<div><h3>Build strength</h3><p class="soft">Barefoot shoes may help strengthen the small muscles in your feet over time.</p></div>
+<div><h3>Better balance</h3><p class="soft">A thin sole lets you feel the ground, which many people find helps balance.</p></div>
+<div><h3>Ease in</h3><p class="soft">New to barefoot? Every pair comes with our free transition guide. Start slow.</p></div>
+</div>
+<div class="compare">
+<p class="kicker">What people want from barefoot shoes</p>
+<div class="bar"><span>Comfort</span><span class="t"><i style="width:70%"></i></span><span>23</span></div>
+<div class="bar"><span>Foot health</span><span class="t"><i style="width:61%"></i></span><span>20</span></div>
+<div class="bar"><span>Athletic performance</span><span class="t"><i style="width:58%"></i></span><span>19</span></div>
+<p class="soft" style="font-size:13px;margin-top:10px">Number of the 33 people surveyed who picked each reason.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="explore" aria-labelledby="exp-h">
+<div class="wrap">
+<p class="kicker">#ExploreBeyond</p>
+<h2 id="exp-h">Everyday streets or open trails. Move your way.</h2>
+<div class="ads">
+<figure><img src="img/ad-built.png" alt="Krawl ad: the cream shoe on volcanic rock at sunset, headline Barefoot shoes. Built to go beyond, with wide toe box, flexible feel and lightweight design" width="722" height="713"><figcaption class="soft">Built to go beyond.</figcaption></figure>
+<figure><img src="img/ad-style.png" alt="Krawl ad: a hiker resting on a boulder below snowy peaks, headline Style that moves with you" width="1209" height="676"><figcaption class="soft">Style that moves with you.</figcaption></figure>
+<figure><img src="img/ad-basic.png" alt="Krawl ad: legs in cream barefoot shoes over a forest, headline Barefoot doesn’t have to look basic" width="653" height="650"><figcaption class="soft">Barefoot doesn’t have to look basic.</figcaption></figure>
+</div>
+<p class="soft" style="margin-top:24px">Follow Krawl on Instagram and TikTok for drops, trail videos and community hikes and workouts.</p>
+</div>
+</section>
+
+<section class="band" id="buy" aria-labelledby="buy-h" style="background:var(--panel)">
+<div class="wrap">
+<p class="kicker">How to buy</p>
+<h2 id="buy-h">Order online first. Try them on soon.</h2>
+<div class="steps">
+<div><b>Online</b><p class="soft">Order here or through our Instagram and TikTok posts and we ship to your door.</p></div>
+<div><b>Pop-ups</b><p class="soft">Try them on at our booths at outdoor and fitness events.</p></div>
+<div><b>In stores, later</b><p class="soft">Krawl stores, then retail partners like Dick’s and DSW.</p></div>
+</div>
+<div class="perks"><a href="#fit" style="padding:10px 16px;border-radius:999px;background:var(--panel);font-weight:700;font-size:15px">Easy fit guide</a><span>Free fit exchanges</span><span>Student discount</span><span>Refer a friend, both save</span></div>
+</div>
+</section>
+
+<section class="band dark" id="waitlist" aria-labelledby="wl-h">
+<div class="wrap wl">
+<div>
+<p class="kicker">Limited first drop</p>
+<h2 id="wl-h">Get first access to the launch.</h2>
+<p class="soft" style="margin-top:16px">Join the waitlist to reserve a pair before the first drop sells out, and get the student discount code when preorders open.</p>
+</div>
+<form id="wlform" novalidate>
+<label class="f" for="wl-email">Email<input type="email" id="wl-email" autocomplete="email" placeholder="you@example.com" required></label>
+<div class="two">
+<label class="f" for="wl-size">US size<select id="wl-size"></select></label>
+<label class="f" for="wl-col">Colour<select id="wl-col"><option>Cream</option><option>Charcoal</option></select></label>
+</div>
+<button class="btn" type="submit" id="wl-go">Join the waitlist</button>
+<p class="ok" id="wl-ok" role="status"></p>
+<p class="demo">Demo form for a student business project: nothing is sent or stored.</p>
+</form>
+</div>
+</section>
+
+<section class="band" id="faq" aria-labelledby="faq-h">
+<div class="wrap faq">
+<div><p class="kicker">FAQ</p><h2 id="faq-h">Good questions.</h2></div>
+<div>
+<details><summary>What is a barefoot shoe?</summary><p class="soft">A shoe with a wide toe box, a thin flat sole with no heel lift, and a flexible build, so your foot moves close to how it would barefoot.</p></details>
+<details><summary>How do I find my size?</summary><p class="soft">Use our <a href="#fit">fit guide</a>: measure your foot from heel to longest toe and it gives you your size. Not right? Exchanges for fit are free.</p></details>
+<details><summary>I’ve never worn barefoot shoes. Where do I start?</summary><p class="soft">Ease in. Wear them for short walks first and build up over a few weeks. Our free transition guide walks you through it.</p></details>
+<details><summary>How much will they cost?</summary><p class="soft">Our launch price will be between $75 and $100, with student and referral discounts for waitlist members.</p></details>
+<details><summary>Where are you based?</summary><p class="soft">Krawl is headquartered in Mundelein, Illinois. Our shoes are made by an experienced partner footwear manufacturer.</p></details>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<img src="img/logo.jpg" alt="Krawl logo with the tagline Explore Beyond" width="1248" height="832">
+<div><p><b style="color:#EFE8DA">Krawl</b><br>Mundelein, IL<br>On Instagram and TikTok</p></div>
+<p style="max-width:28em">Krawl is a student business concept created for an AP Business class. Product images are design mock-ups.</p>
+</div>
+</footer>
+
+<script>
+{
+const reserve=document.getElementById('reserve');
+const wlCol=document.getElementById('wl-col');
+document.querySelectorAll('input[name=col]').forEach(r=>r.addEventListener('change',()=>{reserve.textContent='Reserve the '+r.value+' pair';wlCol.value=r.value;}));
+const M=[[6,24.1],[6.5,24.4],[7,24.8],[7.5,25.4],[8,25.7],[8.5,26],[9,26.7],[9.5,27],[10,27.3],[10.5,27.9],[11,28.3],[11.5,28.6],[12,29.4],[13,30.2]];
+const W=[[5,22.2],[5.5,22.5],[6,22.9],[6.5,23.5],[7,23.8],[7.5,24.1],[8,24.6],[8.5,25.1],[9,25.4],[9.5,25.9],[10,26.2],[10.5,26.7],[11,27.1],[12,27.9]];
+const $=id=>document.getElementById(id);
+const wlSize=$("wl-size");
+wlSize.innerHTML=M.map(r=>"<option>Men’s "+r[0]+"</option>").join("")+W.map(r=>"<option>Women’s "+r[0]+"</option>").join("");
+wlSize.value="Men’s 9";
+let fit="m",unit="cm",pick=null;
+const inch=cm=>(cm/2.54).toFixed(1);
+const press=(a,b)=>{a.setAttribute("aria-pressed","true");b.setAttribute("aria-pressed","false")};
+function calc(){
+ const rows=fit==="m"?M:W,label=fit==="m"?"Men’s ":"Women’s ";
+ let v=parseFloat($("foot").value);const cm=unit==="in"?v*2.54:v;
+ pick=null;
+ if(v>0){pick=rows.find(r=>r[1]>=cm-0.05)||null}
+ if(!(v>0)){$("res-size").textContent="Enter a length";$("res-note").textContent="Measure heel to longest toe.";}
+ else if(!pick){const big=cm>rows[rows.length-1][1];$("res-size").textContent=big?"Above our chart":"Below our chart";$("res-note").textContent="Check the number, or email us for fit help before preordering.";}
+ else{$("res-size").textContent="US "+label+pick[0];$("res-note").textContent="Fits feet up to "+(unit==="in"?inch(pick[1])+" in":pick[1]+" cm")+". Leaves room for your toes to spread.";}
+ $("res-use").style.visibility=pick?"visible":"hidden";
+ $("chart").innerHTML=rows.map(r=>"<tr"+(pick===r?" class=\"on\"":"")+"><td>"+label+r[0]+"</td><td>"+r[1]+"</td><td>"+inch(r[1])+"</td></tr>").join("");
+ const on=$("chart").querySelector(".on");if(on){const w=on.closest(".chart-wrap");w.scrollTop=Math.max(0,on.offsetTop-w.clientHeight/2)}
+}
+$("fit-m").addEventListener("click",()=>{fit="m";press($("fit-m"),$("fit-w"));calc()});
+$("fit-w").addEventListener("click",()=>{fit="w";press($("fit-w"),$("fit-m"));calc()});
+$("u-cm").addEventListener("click",()=>{if(unit!=="cm"){const v=parseFloat($("foot").value);if(v>0)$("foot").value=(v*2.54).toFixed(1);unit="cm";press($("u-cm"),$("u-in"));calc()}});
+$("u-in").addEventListener("click",()=>{if(unit!=="in"){const v=parseFloat($("foot").value);if(v>0)$("foot").value=(v/2.54).toFixed(1);unit="in";press($("u-in"),$("u-cm"));calc()}});
+$("foot").addEventListener("input",calc);
+$("res-use").addEventListener("click",()=>{if(pick)wlSize.value=(fit==="m"?"Men’s ":"Women’s ")+pick[0]});
+calc();
+const form=document.getElementById('wlform'),ok=document.getElementById('wl-ok'),em=document.getElementById('wl-email');
+form.addEventListener('submit',e=>{e.preventDefault();
+ if(!em.value||!em.checkValidity()){ok.style.display='block';ok.textContent='Please enter a valid email address.';em.focus();return;}
+ ok.style.display='block';ok.textContent='You’re on the list: size '+document.getElementById('wl-size').value+', '+wlCol.value+'. (Demo only: nothing was sent.)';
+ form.querySelector('button').disabled=true;});
+}
+</script>
+</body>
+</html>
